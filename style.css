@@ -12,8 +12,9 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #daa85a;
-    color: #362307;
+    background-color: #EDAF97;
+    color: #362417;
+    outline-color: #FFE066;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
 }
@@ -30,9 +31,9 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background: #362307;
-    color: #eedbb8;
-    border-right: 4px solid #eedbb8;
+    background: #C49792;
+    color: #362417;
+    border-right: 4px solid #362417;
     padding: 24px 14px;
     text-align: left;
 }
@@ -45,7 +46,7 @@ aside a {
     display: block;
     margin-top: 6px;
     padding: 6px 8px;
-    color: #eedbb8;
+    color: #362417;
     font-weight: bold;
     text-decoration: none;
 }
@@ -53,6 +54,10 @@ aside a {
 aside a:hover {
     background: #eedbb8;
     color: #362307;
+}
+aside a.current {
+    background: #362307;
+    color: #eedbb8;
 }
  
 main {
@@ -80,7 +85,7 @@ section {
     margin: 0 auto;
     padding: 34px 16px 20px 22px;
     background-color: #fff0c2;
-    border-left: 6px solid #976123;
+    border-left: 6px solid #DD403A;
     transform: rotate(-3deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
 }
@@ -114,7 +119,7 @@ section {
     padding-top: 30px;
 }
  
-#top-drawer:hover {
+#top-drawer:hover, #top-drawer:focus-within {
     transform: translateY(-135px);
 }
  
@@ -127,10 +132,35 @@ section {
     padding-right: 32px;
 }
  
-#left-drawer:hover {
+#left-drawer:hover, #left-drawer:focus-within {
     transform: translateX(-165px);
 }
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+}
  
+#bottom-drawer:hover, #bottom-drawer:focus-within {
+    transform: translateY(135px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
+ 
+#right-drawer:hover, #right-drawer:focus-within {
+    transform: translateX(165px);
+}
+
 article,
 figure {
     margin: 0;
